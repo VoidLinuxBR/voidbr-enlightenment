@@ -32,7 +32,6 @@ depends=(
 	pavucontrol                 # Mixer completo (o módulo mixer do E cobre o básico)
 	wireplumber                 # wpctl: volume na central de controle do módulo voidbr
 	bluez                       # bluetoothctl: liga/desliga o Bluetooth na central de controle
-	voidbr-enlightenment-config # Skel e padrões (perfil VoidBR, paleta Tokyo Night, wallpaper)
 	python3-gobject             # voidbr-enlightenment-tweaks (GTK4 + PyGObject)
 	gtk4
 
@@ -88,6 +87,7 @@ depends=(
 	voidbr-ai         # Assistente de IA do VoidBR (favorito na barra)
 	xdg-utils
 	xdg-user-dirs
+	voidbr-enlightenment-config # Skel e padrões (perfil VoidBR, paleta Tokyo Night, wallpaper)
 )
 backup=()
 
